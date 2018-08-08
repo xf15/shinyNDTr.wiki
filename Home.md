@@ -18,15 +18,13 @@ ipt", "sidebarCollapsed", "sidebarItemExpanded")
 ## commenting scheme
 * to be implemented ends with an exclamation mark
 ## future enhancement
-* implement the file pattern features in create_binned_data()
 * ggplot binary and continuous raster data; mitigate the part to single neuron analysis
 * user uploaded data visibility
 * show something like my tDecodingObject and tDecoding Protocol in a dataframe
-* file options: .Rmd, .nb.html, .nb 
 * in tutorials, names of variables passed as arguments should be the name of the argument prefixed with something like "my_" 
 * have the option of saving state https://github.com/aoles/shinyURL
 * parallizing converting .mat raster to .Rda raster
-* the font 
+* the font, "label for TextOutput"
 * online database, hosting data on github is slowing down pushing and pulling
 ## to be implemented
 * naming in dataframe
