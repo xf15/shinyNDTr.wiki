@@ -18,6 +18,7 @@ ipt", "sidebarCollapsed", "sidebarItemExpanded")
 ## commenting scheme
 * to be implemented ends with an exclamation mark
 ## future enhancement
+* sink console to output process?
 * ggplot binary and continuous raster data; mitigate the part to single neuron analysis
 * user uploaded data visibility
 * show something like my tDecodingObject and tDecoding Protocol in a dataframe
