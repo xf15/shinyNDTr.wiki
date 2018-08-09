@@ -54,7 +54,8 @@ ipt", "sidebarCollapsed", "sidebarItemExpanded")
 ## what I testified
 * `search()` list pakcages attached. 
 ## to be settled
-* typing NDTr dir on the web
+* NDTr dir input on the web
+* dir input for shinyFiles
 * boxcar for binning
 * time cannot be computed since site_info is not used. have to usa sample not time.
 * more names
