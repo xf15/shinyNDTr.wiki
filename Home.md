@@ -2,6 +2,7 @@ Welcome to the NDTr_Shiny_app wiki!
 # Cindy
 ## to do
 * shiny, neuron versus file/data choose one
+* rename module bin as pre
 ## personal naming scheme
 I partially picked up Dyllan's habit and transformed it into 
     * R: b*, l*, df_*
