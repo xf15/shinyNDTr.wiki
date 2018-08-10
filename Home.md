@@ -6,7 +6,7 @@ Welcome to the NDTr_Shiny_app wiki!
 ## personal naming scheme
 I partially picked up Dyllan's habit and transformed it into 
     * R: b*, l*, df_*
-    * matlab: d*, t*, s*(stands for struct) 
+    * matlab: b*, t*, s*(stands for struct) 
 ## naming scheme of shiny app
 * global variables are not prefixed
 * inputs and outputs are prefixed with the name of the tab they are under, for example, DS_list_of_binned_files.
@@ -15,6 +15,7 @@ I partially picked up Dyllan's habit and transformed it into
 * variables created simply to pass value inside functions are prefixed with "temp"
 * booleans are prefixed with "*_b" 
 * reactiveValues are prefixed with "rv"
+* eventReactive funcitons are prefixed with "er_"
 ipt", "sidebarCollapsed", "sidebarItemExpanded")                  
 ## commenting scheme
 * to be implemented ends with an exclamation mark
