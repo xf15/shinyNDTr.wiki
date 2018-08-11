@@ -48,6 +48,8 @@ I partially picked up Dyllan's habit and transformed it into
         * specific_labels_names_to_use(in matlab tutorial)/specific_binned_label_name(in readout.info) -> var_to_use
         * the_training_label_numbers(in readout.info)/the_training_label_names(in matlab tutorial) -> training_level_groups
         *  the_testing_label_numbers(in readout.info)/the_testing_label_names(in matlab tutorial) -> testing_level_group
+        * num_times_to_repeat_labels_per_cv_block -> num_repeats_per_level_per_cv_split
+
 * bin_data_one_site vs.  bin_data_one_site2 
 ## questions
 * shoudln't we copy import from namespace to description?
@@ -61,7 +63,6 @@ I partially picked up Dyllan's habit and transformed it into
 * boxcar for binning
 * time cannot be computed since site_info is not used. have to usa sample not time.
 * more names
-    * num_times_to_repeat_labels_per_cv_block -> num_level_repeat_per_cv_split
 ## Ethan to do
 ## shiny issues
 * https://stackoverflow.com/questions/41706201/shiny-numericinput-does-not-respect-min-and-max-values
