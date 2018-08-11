@@ -18,7 +18,6 @@ I partially picked up Dyllan's habit and transformed it into
 * booleans are prefixed with "*_b" 
 * reactiveValues are prefixed with "rv"
 * eventReactive funcitons are prefixed with "er_"
-ipt", "sidebarCollapsed", "sidebarItemExpanded")                  
 ## commenting scheme
 * to be implemented ends with an exclamation mark
 ## future enhancement
