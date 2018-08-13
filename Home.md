@@ -1,8 +1,7 @@
 Welcome to the NDTr_Shiny_app wiki!
 # Cindy
 ## to do
-* shiny, neuron versus file/data choose one
-* rename module bin as pre
+* decide if we want to use tidymodel and connect the app to svm
 ## workflow
 * push after something starts to work and before printings are erased to make it more understanding friendly for my future self.
 ## personal naming scheme
