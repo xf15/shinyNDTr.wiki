@@ -12,7 +12,7 @@ I partially picked up Dyllan's habit and transformed it into
     * R: b*, l*, df_*
     * matlab: b*, t*, s*(stands for struct) 
 ## essential components
-* chosen_script, chosen_raster, and chosen_binned are chosen from the server using shinyFiles
+* chosen_raster, chosen_binned, chosen_script, and chosen_result are chosen from the server using shinyFiles
 * 
 ## naming scheme of shiny app
 * global variables are not prefixed
