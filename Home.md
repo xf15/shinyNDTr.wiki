@@ -13,7 +13,7 @@ I partially picked up Dyllan's habit and transformed it into
     * matlab: b*, t*, s*(stands for struct) 
 ## essential components
 * chosen_raster, chosen_binned, chosen_script, and chosen_result are chosen from the server using shinyFiles
-* 
+* to_be_saved_script and to_be_saved_result
 ## naming scheme of shiny app
 * global variables are not prefixed
 * inputs and outputs are prefixed with the name of the tab they are under, for example, DS_list_of_binned_files.
