@@ -1,5 +1,8 @@
 Welcome to the NDTr_Shiny_app wiki!
 # Cindy
+## recommended learning materials
+* https://www.rstudio.com/resources/webinars/shiny-developer-conference/
+* http://r-pkgs.had.co.nz/package.html
 ## to do
 * sample -> data for the three DS functions
 * decide if we want to use tidymodel and connect the app to svm
