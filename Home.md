@@ -1,32 +1,15 @@
 Welcome to the NDTr_Shiny_app wiki!
-# Cindy
-## recommended learning materials
-* https://www.rstudio.com/resources/webinars/shiny-developer-conference/
-* http://r-pkgs.had.co.nz/package.html
+
 ## to do
 * sample -> data for the three DS functions
 * decide if we want to use tidymodel and connect the app to svm
 * decoding result doesn't contain information about DS and FP
-## workflow
-* push after something starts to work and before printings are erased to make it more understanding friendly for my future self.
-## personal naming scheme
-I partially picked up Dyllan's habit and transformed it into 
-    * R: b*, l*, df_*
-    * matlab: b*, t*, s*(stands for struct) 
+
+
 ## essential components
 * chosen_raster, chosen_binned, chosen_script, and chosen_result are chosen from the server using shinyFiles
 * to_be_saved_script and to_be_saved_result
-## naming scheme of shiny app
-* global variables are not prefixed
-* inputs and outputs are prefixed with the name of the tab they are under, for example, DS_list_of_binned_files.
-* reactive functions are prefixed with "reactive"
-* variables in the scope of renderUI are prefixed with "private"
-* variables created simply to pass value inside functions are prefixed with "temp"
-* booleans are prefixed with "*_b" 
-* reactiveValues are prefixed with "rv"
-* eventReactive funcitons are prefixed with "er_"
-## commenting scheme
-* to be implemented ends with an exclamation mark
+
 ## future enhancement
 * use observe to call funcitons, so function is spilled before execution?
 * sink console to output process?
